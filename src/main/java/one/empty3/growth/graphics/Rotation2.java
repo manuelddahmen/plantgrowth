@@ -14,38 +14,6 @@
  *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package one.empty3.growth.graphics;
 
 import one.empty3.library.Matrix33;
@@ -130,7 +98,7 @@ public class Rotation2 {
         Point3D projeté = X.plus(V.mult(num / den));
 
         for (int i = 0; i < 3; i++) {
-            if (projeté.get(i) == Double.NaN) {
+            if (Double.isNaN(projeté.get(i))) {
                 projeté = P;
             }
         }
@@ -156,7 +124,7 @@ public class Rotation2 {
 
         double distance = P.moins(X).norme();
 
-        Matrix33 rotationPlanPperdAB = new Matrix33(new double[]
+        Matrix33 rotationPlanPperdAB = new Matrix33(new Double[]
                 {
                         Math.cos(angle), Math.sin(angle), 0d,
                         -Math.sin(angle), Math.cos(angle), 0d,

@@ -13,22 +13,6 @@
  *     You should have received a copy of the GNU General Public License
  *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
  */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
 /**
  * RU( ) =
  * 2
@@ -81,7 +65,14 @@ public class Turtle3D_4 {
 
     public Turtle3D_4(ZBuffer z) {
         this.zBuffer = z;
-        scene = new Scene();
+        if (z != null && z.scene() != null) {
+            scene = z.scene();
+        } else {
+            scene = new Scene();
+            if (z != null) {
+                z.scene(scene);
+            }
+        }
         position = Point3D.O0;
         R = Matrix33.I;
     }
@@ -89,21 +80,21 @@ public class Turtle3D_4 {
     public void transform(double angleU, double angleL, double angleH) {
         Matrix33[] ulhMatrices =
                 new Matrix33[]{
-                        new Matrix33(new double[]{
-                                Math.cos(angleU), Math.sin(angleU), 0,
-                                -Math.sin(angleU), Math.cos(angleU), 0,
-                                0, 0, 1
+                        new Matrix33(new Double[]{
+                                Math.cos(angleU), Math.sin(angleU), 0.,
+                                -Math.sin(angleU), Math.cos(angleU), 0.,
+                                0., 0., 1.
 
                         }),
-                        new Matrix33(new double[]{
-                                Math.cos(angleL), 0, -Math.sin(angleL),
-                                0, 1, 0,
-                                Math.sin(angleL), 0, Math.cos(angleL)
+                        new Matrix33(new Double[]{
+                                Math.cos(angleL), 0., -Math.sin(angleL),
+                                0., 1., 0.,
+                                Math.sin(angleL), 0., Math.cos(angleL)
                         }),
-                        new Matrix33(new double[]{
-                                1, 0, 0,
-                                0, Math.cos(angleH), -Math.sin(angleH),
-                                0, Math.sin(angleH), Math.cos(angleH)
+                        new Matrix33(new Double[]{
+                                1., 0., 0.,
+                                0., Math.cos(angleH), -Math.sin(angleH),
+                                0., Math.sin(angleH), Math.cos(angleH)
                         })
                 };
         R = ulhMatrices[0].
@@ -165,7 +156,11 @@ public class Turtle3D_4 {
 
     public void setzBuffer(ZBuffer zBuffer) {
         this.zBuffer = zBuffer;
-        zBuffer.scene(this.scene = new Scene());
+        if (zBuffer.scene() == null) {
+            zBuffer.scene(this.scene = new Scene());
+        } else {
+            this.scene = zBuffer.scene();
+        }
     }
 
 }

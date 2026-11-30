@@ -14,70 +14,6 @@
  *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Foobar is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Foobar is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Foobar.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Foobar is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Foobar is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Foobar.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Foobar is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Foobar is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Foobar.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package one.empty3.growth.graphics;
 
 import one.empty3.library.*;
@@ -94,18 +30,18 @@ public class Turtle3D_2 {
     private Color color = Color.BLACK;
 
     private Point3D matriceRepereULH(Point3D p3dUnite) {
-        return /* RZ */new Matrix33(new double[]{
-                Math.cos(p3dUnite.getX()), -Math.sin(p3dUnite.getX()), 0,
-                Math.sin(p3dUnite.getX()), Math.cos(p3dUnite.getX()), 0,
-                0, 0, 1
-        }).mult( /* RY */new Matrix33(new double[]{
-                Math.cos(p3dUnite.getX()), 0, Math.sin(p3dUnite.getX()),
-                0, 1, 0,
-                -Math.sin(p3dUnite.getX()), 0, Math.cos(p3dUnite.getX())
-        })).mult( /* RX */new Matrix33(new double[]{
-                1, 0, 0,
-                0, Math.cos(p3dUnite.getX()), -Math.sin(p3dUnite.getX()),
-                0, Math.sin(p3dUnite.getX()), Math.cos(p3dUnite.getX())
+        return /* RZ */new Matrix33(new Double[]{
+                Math.cos(p3dUnite.getX()), -Math.sin(p3dUnite.getX()), 0.,
+                Math.sin(p3dUnite.getX()), Math.cos(p3dUnite.getX()), 0.,
+                0., 0., 1.
+        }).mult( /* RY */new Matrix33(new Double[]{
+                Math.cos(p3dUnite.getX()), 0., Math.sin(p3dUnite.getX()),
+                0., 1., 0.,
+                -Math.sin(p3dUnite.getX()), 0., Math.cos(p3dUnite.getX())
+        })).mult( /* RX */new Matrix33(new Double[]{
+                1., 0., 0.,
+                0., Math.cos(p3dUnite.getX()), -Math.sin(p3dUnite.getX()),
+                0., Math.sin(p3dUnite.getX()), Math.cos(p3dUnite.getX())
         })).mult(p3dUnite);
     }
 
@@ -113,21 +49,21 @@ public class Turtle3D_2 {
 
         Matrix33[] ulhMatrices =
                 new Matrix33[]{
-                        new Matrix33(new double[]{
-                                Math.cos(angleU), Math.sin(angleU), 0,
-                                -Math.sin(angleU), Math.cos(angleU), 0,
-                                0, 0, 1
+                        new Matrix33(new Double[]{
+                                Math.cos(angleU), Math.sin(angleU), 0.,
+                                -Math.sin(angleU), Math.cos(angleU), 0.,
+                                0., 0., 1.
 
                         }),
-                        new Matrix33(new double[]{
-                                Math.cos(angleL), 0, -Math.sin(angleL),
-                                0, 1, 0,
-                                Math.sin(angleL), 0, Math.cos(angleL)
+                        new Matrix33(new Double[]{
+                                Math.cos(angleL), 0., -Math.sin(angleL),
+                                0., 1., 0.,
+                                Math.sin(angleL), 0., Math.cos(angleL)
                         }),
-                        new Matrix33(new double[]{
-                                1, 0, 0,
-                                0, Math.cos(angleH), -Math.sin(angleH),
-                                0, Math.sin(angleH), Math.cos(angleH)
+                        new Matrix33(new Double[]{
+                                1., 0., 0.,
+                                0., Math.cos(angleH), -Math.sin(angleH),
+                                0., Math.sin(angleH), Math.cos(angleH)
                         })};
 
 

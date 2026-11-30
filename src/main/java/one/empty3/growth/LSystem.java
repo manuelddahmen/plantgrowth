@@ -14,217 +14,8 @@
  *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package one.empty3.growth;
 
-import one.empty3.library.core.raytracer.tree.*;
 import one.empty3.growth.graphics.Turtle2D;
 
 import java.util.*;
@@ -254,7 +45,18 @@ public class LSystem {
     }
 
     public void addInitialParameter(Symbol symbol, Parameter parameter) {
+        init();
+        parameter.lSystem = this;
         initialParameters.put(symbol, parameter);
+        parameters.addParameter(0, parameter);
+        if (symbol != null && symbol.getValue() != null) {
+            String symKey = symbol.getValue().toString();
+            if (!symKey.equals(parameter.getName())) {
+                Parameter alias = new Parameter(symKey, parameter.getValue());
+                alias.lSystem = this;
+                parameters.addParameter(0, alias);
+            }
+        }
     }
 
 
@@ -264,8 +66,7 @@ public class LSystem {
 
 
     public void addInitialParam(Symbol symbol, Parameter parameter) throws Exception {
-        initialParameters.put(symbol, parameter);
-
+        addInitialParameter(symbol, parameter);
     }
 
     public Parameter getInitialParam(Symbol key) {
@@ -273,8 +74,15 @@ public class LSystem {
     }
 
     public Parameter getParam(int t, String name) {
-
-        return parameters.getParameter(t, name);
+        Parameter p = parameters.getParameter(t, name);
+        if (p == null) {
+            for (Map.Entry<Symbol, Parameter> entry : initialParameters.entrySet()) {
+                if (entry.getKey() != null && ("" + entry.getKey().getValue()).equals(name)) {
+                    return entry.getValue();
+                }
+            }
+        }
+        return p;
     }
 
     public HashMap<String, Parameter> getParams(int t) {
@@ -307,33 +115,30 @@ public class LSystem {
 
 
         for (int i = 0; i < data.size(); i++) {
-            int ok = 0;
+            boolean matched = false;
 
             for (java.util.Map.Entry<SymbolSequence, SymbolSequence> entry : rules.entrySet()) {
-
-                SymbolSequence symbols = entry.getKey().parts();
+                int ok = 0;
+                SymbolSequence ruleSymbols = entry.getKey().parts();
                 SymbolSequence replacement = entry.getValue().parts();
-                for (int j = 0; j < symbols.size() &&
-                        i + j < data.size()
-                        ; j++) {
-                    if (data.get(i + j).equals(symbols.get(j))) {
-                        ok++;
-                    } else {
-                        ok = 0;
+                if (ruleSymbols.size() > 0 && i + ruleSymbols.size() <= data.size()) {
+                    for (int j = 0; j < ruleSymbols.size(); j++) {
+                        if (data.get(i + j).equals(ruleSymbols.get(j))) {
+                            ok++;
+                        } else {
+                            break;
+                        }
                     }
-
-                    if (ok == symbols.size() && ok > 0) {
+                    if (ok == ruleSymbols.size()) {
                         rest.addAll(replacement);
-                        i = i + j;
-                        ok = 0;
+                        i = i + ruleSymbols.size() - 1;
+                        matched = true;
                         break;
                     }
                 }
-
             }
-            if (ok == 0) {
+            if (!matched) {
                 rest.add(data.get(i));
-
             }
 
         }
@@ -353,15 +158,12 @@ public class LSystem {
         rule[0] = new SymbolSequence();
         rule[1] = new SymbolSequence();
 
-        byte[] searBytes = search.getBytes();
-
-        byte[] replBytes = replacement.getBytes();
-        for (byte searByte : searBytes) {
-            rule[0].add(new Symbol((char) searByte));
+        for (int idx = 0; idx < search.length(); idx++) {
+            rule[0].add(new Symbol(search.charAt(idx)));
         }
 
-        for (byte replByte : replBytes) {
-            rule[1].add(new Symbol((char) replByte));
+        for (int idx = 0; idx < replacement.length(); idx++) {
+            rule[1].add(new Symbol(replacement.charAt(idx)));
         }
 
         addRule(rule[0], rule[1]);
@@ -369,31 +171,38 @@ public class LSystem {
 
     public void addInitialSymbols(String is) {
         SymbolSequence start = new SymbolSequence();
-        byte[] replBytes = is.getBytes();
-        for (byte searByte : replBytes) {
-            start.add(new Symbol((char) searByte));
+        for (int idx = 0; idx < is.length(); idx++) {
+            start.add(new Symbol(is.charAt(idx)));
         }
         setCurrentSymbols(start);
     }
 
     private void updateParams() {
-        HashMap<String, Parameter> parameters = this.parameters.getParameters(t - 1);
-        if (parameters != null)
-            parameters.forEach(new BiConsumer<String, Parameter>() {
+        HashMap<String, Parameter> prevParams = this.parameters.getParameters(t - 1);
+        if (prevParams != null) {
+            prevParams.forEach(new BiConsumer<String, Parameter>() {
                 @Override
                 public void accept(String s, Parameter parameter) {
                     if (parameter != null) {
-                        FunctionalParameter f;
-                        f = new FunctionalParameter(
-                                parameter.getName(),
-                                parameter.eval(getT(), 0),
-                                parameter.getFormula());
-                        LSystem.this.parameters.addParameter(t, f);
+                        Parameter nextParam;
+                        if (parameter instanceof FunctionalParameter && parameter.getFormula() != null) {
+                            FunctionalParameter fp = new FunctionalParameter(
+                                    parameter.getName(),
+                                    parameter.getValue(),
+                                    parameter.getFormula());
+                            fp.lSystem = LSystem.this;
+                            Double val = fp.eval(getT(), 1);
+                            fp.setValue(val);
+                            nextParam = fp;
+                        } else {
+                            nextParam = new Parameter(parameter.getName(), parameter.getValue());
+                            nextParam.lSystem = LSystem.this;
+                        }
+                        LSystem.this.addParameter(t, nextParam);
                     }
-
                 }
             });
-
+        }
     }
 
 
@@ -401,48 +210,48 @@ public class LSystem {
 
     }
 
-    // TODO Vérifier cette méthode.
     public SymbolSequence getCurrentSymbols() {
 
-        if (symbols.size() == 0) {
+        if (symbols.isEmpty()) {
             SymbolSequence ss;
             symbols.add(ss = new SymbolSequence());
-            initialParameters.forEach((symbol, parameter) -> ss.add(symbol));
+            initialParameters.forEach((symbol, parameter) -> {
+                if (!ss.getSymbols().contains(symbol)) {
+                    ss.add(symbol);
+                }
+            });
             return symbols.get(0);
         }
-        if (symbols.size() < t)
+        if (symbols.size() <= t)
             return symbols.get(symbols.size() - 1);
         return symbols.get(t);
     }
 
     public void setCurrentSymbols(SymbolSequence ss) {
-        symbols.add(ss);
+        if (symbols.size() == 1 && symbols.get(0).size() == 0 && t == 0) {
+            symbols.set(0, ss);
+        } else {
+            symbols.add(ss);
+        }
     }
 
     public String toString() {
-        final String[] s = {"LSystem(t==" + t + "\n"};
-        for (int i = 0; i < symbols.size(); i++) {
-            s[0] += "\nData\nSTEP" + i + "\n----\n";
-            s[0] += symbols.get(i).parts().toString();
+        StringBuilder sb = new StringBuilder("LSystem(t==").append(t).append("\n");
+        for (int idx = 0; idx < symbols.size(); idx++) {
+            sb.append("\nData\nSTEP").append(idx).append("\n----\n");
+            sb.append(symbols.get(idx).parts().toString());
         }
-        s[0] += "\nParameters values: \n";
-        s[0] += parameters.toString();
-        s[0] += "\nInitial parameters: \n";
-        initialParameters.forEach(new BiConsumer<Symbol, Parameter>() {
-            @Override
-            public void accept(Symbol symbol, Parameter parameter) {
-                s[0] += "Symbol : " + symbol.getValue() + " Parameter : " + parameter.toString() + "\n";
-            }
-        });
-        s[0] += "\nRules:\n";
-        rules.forEach(new BiConsumer<SymbolSequence, SymbolSequence>() {
-            @Override
-            public void accept(SymbolSequence symbolSequence, SymbolSequence action) {
-                s[0] += "RULE\n" + symbolSequence.toString() + "\t==>>> " + action.toString() + "\n";
-            }
-
-        });
-        return s[0];
+        sb.append("\nParameters values: \n");
+        sb.append(parameters != null ? parameters.toString() : "null");
+        sb.append("\nInitial parameters: \n");
+        initialParameters.forEach((symbol, parameter) ->
+                sb.append("Symbol : ").append(symbol.getValue()).append(" Parameter : ").append(parameter.toString()).append("\n")
+        );
+        sb.append("\nRules:\n");
+        rules.forEach((symbolSequence, action) ->
+                sb.append("RULE\n").append(symbolSequence.toString()).append("\t==>>> ").append(action.toString()).append("\n")
+        );
+        return sb.toString();
     }
 
     public Map<Symbol, Parameter> getInitialParameters() {
@@ -463,6 +272,7 @@ public class LSystem {
     }
 
     public void addParameter(int t, Parameter functionalParameter) {
+        init();
         functionalParameter.lSystem = this;
         if (t == 0) {
             addInitialParam(functionalParameter);
@@ -473,19 +283,16 @@ public class LSystem {
     }
 
     public void addInitialParam(Parameter f) {
+        init();
         f.lSystem = this;
         parameters.addParameter(0, f);
     }
 
     public void setCurrentSymbols(String a) {
-
         SymbolSequence start = new SymbolSequence();
-        byte[] replBytes = a.getBytes();
-        for (byte searByte : replBytes) {
-            start.add(new Symbol((char) searByte));
+        for (int idx = 0; idx < a.length(); idx++) {
+            start.add(new Symbol(a.charAt(idx)));
         }
         setCurrentSymbols(start);
     }
 }
-
-

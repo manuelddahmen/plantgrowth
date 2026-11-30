@@ -128,7 +128,7 @@ public class TestRotation2_methodeBis extends TestCaseExtended {
                 2 * Math.PI, Point3D.X);
         Point3D y = Point3D.X;
 
-        assertEqualsNaNPoint3D(x);
+        assertEqualsPoint3D(x, y, 0.1);
     }
 
 

@@ -14,158 +14,14 @@
  *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package one.empty3.growth.graphics;
 
 import one.empty3.growth.*;
 
 import java.awt.*;
 import java.util.HashMap;
-import java.util.function.BiConsumer;
-import java.util.function.Consumer;
+import java.util.List;
+import java.util.Map;
 
 public class DrawingLSystem2D {
     private Turtle2D turtle2D;
@@ -187,49 +43,55 @@ public class DrawingLSystem2D {
     public void applyRules() throws NotWellFormattedSystem {
         lSystem.applyRules();
     }
+
     public void drawStep() {
         SymbolSequence currentSymbols = lSystem.getCurrentSymbols();
         SymbolSequence parts = currentSymbols.parts();
-        //System.out.println("s= " + (s==null?"null":s)+"::"+param);
-        parts.getSymbols().stream().filter(symb -> symb instanceof Symbol).map(
-                symb -> (Symbol) symb).forEach(
-                sym -> symbolActionMap.forEach((symbol, s) -> {
-            if ((s != null) && symbol.equals(sym)) {
+        int currentT = lSystem.getT();
+
+        Map<Object, Double> cachedParams = new HashMap<>();
+        symbolActionMap.forEach((symbol, action) -> {
+            if (symbol != null && symbol.getValue() != null) {
                 double paramV = 0;
-                Parameter param = lSystem.getParam(lSystem.getT(), "" + symbol.getValue());
-                if (param != null) {
-                    if (param instanceof Parameter) {
-                        paramV = ((Parameter) param).eval(lSystem.getT(), 1);
-
-                    } else if (param instanceof FunctionalParameter) {
-                        paramV = ((FunctionalParameter) param).eval(lSystem.getT(), 1);
-
+                Parameter param = lSystem.getParam(currentT, "" + symbol.getValue());
+                if (param == null && symbol.getParameters() != null) {
+                    List<Parameter> lst = symbol.getParameters().getParametersLst();
+                    if (lst != null && !lst.isEmpty()) {
+                        param = lst.get(0);
                     }
-                }//System.out.println("s= " + (s==null?"null":s)+"::"+param);
-                switch (s)
-
-                {
-                    case "line":
-                        line(paramV);
-                        break;
-                    case "left":
-                        left(paramV);
-                        break;
-                    case "right":
-                        right(paramV);
-                        break;
-                    case "move":
-                        move(paramV);
-                        break;
-                    case "nothing":
-                        break;
-
-                    default:
-                        break;
                 }
-                System.out.println(s + "(p=" + paramV + ")");
+                if (param != null) {
+                    paramV = param.eval(currentT, 1);
+                }
+                cachedParams.put(symbol.getValue(), paramV);
             }
-        }));
+        });
+
+        parts.getSymbols().stream()
+                .filter(symb -> symb instanceof Symbol)
+                .map(symb -> (Symbol) symb)
+                .forEach(sym -> symbolActionMap.forEach((symbol, s) -> {
+                    if ((s != null) && symbol.getValue().equals(sym.getValue())) {
+                        double paramV = cachedParams.getOrDefault(symbol.getValue(), 0.0);
+                        switch (s) {
+                            case "line":
+                                line(paramV);
+                                break;
+                            case "left":
+                                left(paramV);
+                                break;
+                            case "right":
+                                right(paramV);
+                                break;
+                            case "move":
+                                move(paramV);
+                                break;
+                            case "nothing":
+                            default:
+                                break;
+                        }
+                    }
+                }));
     }
 
     private void move(double v) {
@@ -249,4 +111,3 @@ public class DrawingLSystem2D {
         turtle2D.left(angle);
     }
 }
-

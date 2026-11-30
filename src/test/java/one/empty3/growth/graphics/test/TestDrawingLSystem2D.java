@@ -1,280 +1,11 @@
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package one.empty3.growth.graphics.test;
 
 import one.empty3.growth.*;
 import one.empty3.growth.graphics.DrawingLSystem2D;
 import one.empty3.growth.graphics.Turtle2D;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.junit.runners.JUnit4;
 
 import javax.imageio.ImageIO;
 import java.awt.*;
@@ -285,8 +16,9 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
 
+@RunWith(JUnit4.class)
 public class TestDrawingLSystem2D extends TestCaseExtended {
-    private int MAX = 3;
+    private int MAX = 5;
 
     /**
      * n = 4, δ = 90°
@@ -311,6 +43,7 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
      * Figure 2.5: A sequence of Koch curves obtained by successively modifying
      * the production successor.
      */
+    @Test
     public void testDrawing() throws NotWellFormattedSystem {
         Turtle2D turtle2D;
         LSystem lSystem = new LSystem();
@@ -328,7 +61,9 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
 
         objects = new ArrayList<>();
         try {
-            lSystem.addInitialParam(symbols[1], new Parameter("b", 60.0));
+            Parameter paramB = new Parameter("b", 60.0);
+            objects.add(paramB);
+            lSystem.addInitialParam(symbols[0], paramB);
         } catch (Exception e) {
             e.printStackTrace();
         }
@@ -338,7 +73,9 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
 
         objects = new ArrayList<>();
         try {
-            lSystem.addInitialParam(symbols[1], new Parameter("a", Math.PI / 7));
+            Parameter paramA = new Parameter("a", Math.PI / 7);
+            objects.add(paramA);
+            lSystem.addInitialParam(symbols[1], paramA);
         } catch (Exception e) {
             e.printStackTrace();
         }
@@ -375,12 +112,10 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
 
         DrawingLSystem2D drawingLSystem2D = new DrawingLSystem2D(turtle2D, lSystem, map);
 
-        for (int i = 0; i < 20; i++) {
+        for (int i = 0; i < 12; i++) {
             drawingLSystem2D.drawStep();
             lSystem.applyRules();
-            //System.out.println(lSystem.toString());
         }
-        System.out.println(lSystem.toString());
         try {
             File filename = getUniqueFilenameForProduction("testResults", "testDrawing", "jpg");
             ImageIO.write((RenderedImage) turtle2D.getZeImage(), "jpg", filename);
@@ -391,11 +126,10 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
 
     }
 
+    @Test
     public void testFractaleKoch() throws Exception {
         double angle = Math.PI / 2;
-        String angleStr = ""+angle;
-
-        Turtle2D turtle2D;
+        String angleStr = "" + angle;
 
         LSystem lSystem = new LSystem();
         lSystem.init();
@@ -413,8 +147,8 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
                 "160/(4*t*t)"));
         lSystem.addParameter(0, new FunctionalParameter("+", angle,
                 angleStr));
-        lSystem.addParameter(0, new FunctionalParameter("-", -angle,
-                "-" + angleStr));
+        lSystem.addParameter(0, new FunctionalParameter("-", angle,
+                angleStr));
 
 
         map = new HashMap<>();
@@ -428,11 +162,12 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
         lSystem.setCurrentSymbols("F+F+F+F");
 
 
-        runLSystem(MAX, lSystem, map, 1600, 1200, "testFractaleKoch", true);
+        runLSystem(4, lSystem, map, 1600, 1200, "testFractaleKoch", true);
 
 
     }
 
+    @Test
     public void testFractaleKoch1() throws Exception {
         double angle = Math.PI / 2;
         String angleStr = "" + angle;
@@ -453,8 +188,8 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
                 "160/(4*t)"));
         lSystem.addParameter(0, new FunctionalParameter("+", angle,
                 angleStr));
-        lSystem.addParameter(0, new FunctionalParameter("-", -angle,
-                "-" + angleStr));
+        lSystem.addParameter(0, new FunctionalParameter("-", angle,
+                angleStr));
 
         map = new HashMap<>();
         map.put(symbols[0], graph[0]);
@@ -470,13 +205,12 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
 
     }
 
+    @Test
     public void testDragonCurve() throws Exception {
-        int N = 3;
+        int N = 8;
 
         double angle = Math.PI / 2;
         String angleStr = "" + angle;
-
-        Turtle2D turtle2D;
 
         LSystem lSystem = new LSystem();
         lSystem.init();
@@ -496,8 +230,8 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
                 "160/(t*4)"));
         lSystem.addParameter(0, new FunctionalParameter("+", angle,
                 angleStr));
-        lSystem.addParameter(0, new FunctionalParameter("-", -angle,
-                "-" + angleStr));
+        lSystem.addParameter(0, new FunctionalParameter("-", angle,
+                angleStr));
         lSystem.addParameter(0, new FunctionalParameter("r", 0.0, "0.0"));
         lSystem.addParameter(0, new FunctionalParameter("l", 0.0, "0.0"));
 
@@ -514,18 +248,17 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
         lSystem.setCurrentSymbols("Fl");
 
 
-        runLSystem(N - 1, lSystem, map, 1600, 800, "testDragonCurve", true);
+        runLSystem(N, lSystem, map, 1600, 800, "testDragonCurve", true);
 
 
     }
 
+    @Test
     public void testPseudoHilbert() throws Exception {
-        int N = 3;
+        int N = 4;
 
         double angle = Math.PI / 2;
         String angleStr = "" + angle;
-
-        Turtle2D turtle2D;
 
         LSystem lSystem = new LSystem();
         lSystem.init();
@@ -534,31 +267,32 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
 
         String[] graph = new String[]{"line", "move", "left", "right", "nothing"};
 
-        Symbol[] symbols = new Symbol[3];
+        Symbol[] symbols = new Symbol[5];
         symbols[0] = new Symbol('F');
         symbols[1] = new Symbol('+');
         symbols[2] = new Symbol('-');
+        symbols[3] = new Symbol('L');
+        symbols[4] = new Symbol('R');
 
         lSystem.addParameter(0, new FunctionalParameter("F", 40.0,
                 "160/(t*4)"));
         lSystem.addParameter(0, new FunctionalParameter("+", angle,
                 angleStr));
-        lSystem.addParameter(0, new FunctionalParameter("-", -angle,
-                "-" + angleStr));
-        lSystem.addParameter(0, new FunctionalParameter("r", 0.0, "0.0"));
-        lSystem.addParameter(0, new FunctionalParameter("l", 0.0, "0.0"));
+        lSystem.addParameter(0, new FunctionalParameter("-", angle,
+                angleStr));
+        lSystem.addParameter(0, new FunctionalParameter("R", 0.0, "0.0"));
+        lSystem.addParameter(0, new FunctionalParameter("L", 0.0, "0.0"));
 
         map = new HashMap<>();
         map.put(symbols[0], graph[0]);
         map.put(symbols[1], graph[2]);
         map.put(symbols[2], graph[3]);
+        map.put(symbols[3], graph[4]);
+        map.put(symbols[4], graph[4]);
 
-        //lSystem.addRule("X", "XFYFX+F+YFXFY−F−XFYFX");
-        //lSystem.addRule("Y", "YFXFY−F−XFYFX+F+YFXFY");
         lSystem.addRule("L", "+RF-LFL-FR+");
         lSystem.addRule("R", "-LF+RFR+FL-");
 
-        //lSystem.setCurrentSymbols("X");
         lSystem.setCurrentSymbols("L");
 
         runLSystem(N, lSystem, map, 1600, 800, "PseudoHilbertCurve", true);
@@ -571,7 +305,7 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
         for (int i = 0; i < n; i++) {
             lSystem.applyRules();
             System.out.println("t::" + lSystem.getT());
-            if (i < n - 1 && writeIntermediateImages) {
+            if (writeIntermediateImages || i == n - 1) {
                 BufferedImage bufferedImage = new BufferedImage(width, height, BufferedImage.TYPE_INT_RGB);
                 turtle2D = new Turtle2D(bufferedImage);
                 turtle2D.setZeColor(Color.WHITE);
@@ -579,7 +313,7 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
                 drawingLSystem2D.drawStep();
 
                 try {
-                    File filename = getUniqueFilenameForProduction("testResults", baseFilename, "" + i + ".jpg");
+                    File filename = getUniqueFilenameForProduction("testResults", baseFilename + "_step" + (i + 1), "jpg");
                     ImageIO.write((RenderedImage) turtle2D.getZeImage(), "jpg", filename);
                 } catch (IOException e) {
                     e.printStackTrace();
@@ -588,4 +322,11 @@ public class TestDrawingLSystem2D extends TestCaseExtended {
         }
     }
 
+    public int getMAX() {
+        return MAX;
+    }
+
+    public void setMAX(int MAX) {
+        this.MAX = MAX;
+    }
 }

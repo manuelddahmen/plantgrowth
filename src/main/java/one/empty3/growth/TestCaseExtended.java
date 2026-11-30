@@ -14,150 +14,6 @@
  *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
-/*
- * This file is part of Plants-Growth-2
- *     Plants-Growth-2 is free software: you can redistribute it and/or modify
- *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
- *     (at your option) any later version.
- *
- *     Plants-Growth-2 is distributed in the hope that it will be useful,
- *     but WITHOUT ANY WARRANTY; without even the implied warranty of
- *     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- *     GNU General Public License for more details.
- *
- *     You should have received a copy of the GNU General Public License
- *     along with Plants-Growth-2.  If not, see <http://www.gnu.org/licenses/>.
- */
-
 package one.empty3.growth;
 
 import java.awt.image.BufferedImage;
@@ -167,8 +23,7 @@ import java.util.Properties;
 import one.empty3.library.Point3D;
 import one.empty3.library.ZBuffer;
 import junit.framework.TestCase;
-import org.junit.BeforeClass;
-import org.junit.Test;
+import org.junit.Before;
 
 import javax.imageio.ImageIO;
 
@@ -177,7 +32,7 @@ public class TestCaseExtended extends TestCase {
     private static TestCaseExtended caseExtended;
     private int serId;
 
-    @BeforeClass
+    @Before
     @Override
     public void setUp() throws Exception {
         super.setUp();
@@ -190,29 +45,28 @@ public class TestCaseExtended extends TestCase {
     }
 
     protected void assertEqualsNaNPoint3D(Point3D x) {
-        assertEquals(x.get(0) + x.get(1) + x.get(2), Double.NaN);
+        assertTrue(Double.isNaN(x.get(0) + x.get(1) + x.get(2)));
     }
 
     private int loadSaveNewSerId() {
         File file = new File("configTest.properties");
-        if (!file.exists()) {
-        }
         Properties properties = new Properties();
-        try {
-            properties.load(new FileInputStream(file));
-
-            String property = properties.getProperty(getClass().getCanonicalName());
-            if (property != null) {
-                setSerId(Integer.parseInt(property) + 1);
-            } else {
-                createNewId(null);
+        if (file.exists()) {
+            try (FileInputStream fis = new FileInputStream(file)) {
+                properties.load(fis);
+            } catch (IOException e) {
+                e.printStackTrace();
             }
-        } catch (IOException e) {
-            e.printStackTrace();
         }
-        properties.put(getClass().getCanonicalName(), ((Integer) getSerId()).toString());
-        try {
-            properties.store(new FileOutputStream(file), "Saved again");
+        String property = properties.getProperty(getClass().getCanonicalName());
+        if (property != null) {
+            setSerId(Integer.parseInt(property) + 1);
+        } else {
+            createNewId(null);
+        }
+        properties.put(getClass().getCanonicalName(), Integer.toString(getSerId()));
+        try (FileOutputStream fos = new FileOutputStream(file)) {
+            properties.store(fos, "Saved again");
         } catch (IOException e) {
             e.printStackTrace();
         }
@@ -220,7 +74,7 @@ public class TestCaseExtended extends TestCase {
         return getSerId();
     }
 
-    private void createNewId(Class myClass) {
+    private void createNewId(Class<?> myClass) {
         int nextInt = (int) (Math.random() * 10000000);
         setSerId(nextInt);
     }
@@ -234,6 +88,12 @@ public class TestCaseExtended extends TestCase {
     }
 
     protected File getUniqueFilenameForProduction(String directory, String baseFilename, String extension) throws IOException {
+        if (directory != null) {
+            File dir = new File(directory);
+            if (!dir.exists()) {
+                dir.mkdirs();
+            }
+        }
         File file;
         int lastId = loadSaveNewSerId();
         do {
@@ -241,7 +101,7 @@ public class TestCaseExtended extends TestCase {
                     (directory == null ? "" : directory + File.separator) +
                             baseFilename + "-" + (lastId + 1) +
                             (extension == null ? "" : "_." + extension));
-            System.out.println(file.getCanonicalPath().toString());
+            System.out.println(file.getCanonicalPath());
             setSerId(++lastId);
             loadSaveNewSerId();
         }
@@ -269,12 +129,18 @@ public class TestCaseExtended extends TestCase {
     protected void writeImage(ZBuffer z) {
         z.draw();
         writeImage(z.image());
-
     }
 
     private void emptyTestResultsDirectory() {
-        for (String f : new File("testResults").list()) {
-            new File("testResults" + File.separator + f).delete();
+        File dir = new File("testResults");
+        if (!dir.exists()) {
+            dir.mkdirs();
+        }
+        String[] files = dir.list();
+        if (files != null) {
+            for (String f : files) {
+                new File(dir, f).delete();
+            }
         }
     }
 
