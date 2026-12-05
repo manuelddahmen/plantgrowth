@@ -2,7 +2,7 @@
  * This file is part of Plants-Growth-2
  *     Plants-Growth-2 is free software: you can redistribute it and/or modify
  *     it under the terms of the GNU General Public License as published by
- *     the Free Software Foundation, either version 3 of the License, or
+ *     the Free Software Foundation, either version 2 of the License, or
  *     (at your option) any later version.
  *
  *     Plants-Growth-2 is distributed in the hope that it will be useful,
@@ -21,6 +21,8 @@ plugins {
     id 'maven-publish'
     id 'idea'
     id 'eclipse'
+    id("org.jreleaser") version("1.24.0")
+    id("signing")
 }
 
 eclipse {
@@ -31,7 +33,8 @@ eclipse {
 }
 
 group = 'one.empty3'
-version = '2026.11'
+def versionName = '2026.11'
+version = versionName
 
 def JAVA_VERSION = 21
 
@@ -154,6 +157,69 @@ tasks.named('test') {
     jvmArgs '-Xms256m', '-Xmx1024m'
 }
 
+
+tasks.configureEach { task ->
+    if (task.class.name.contains('JReleaser')) {
+        if (task.hasProperty('outputDirectory')) {
+            task.outputDirectory = layout.buildDirectory.dir("jreleaser-out")
+        }
+    }
+}
+
+
+
+Properties properties = new Properties()
+try {
+    // Other configuration here
+    File propertiesFile = new File('./../private.properties/gradle.properties')
+    if (propertiesFile.exists()) {
+        propertiesFile.withInputStream {
+            properties.load(it)
+        }
+    } else {
+        println "[JReleaser Notice] Private properties file not found at: ${propertiesFile.absolutePath}"
+    }
+} catch (Exception ex) {
+    println "[JReleaser Notice] Error loading private properties: ${ex.message}"
+}
+
+
+Properties propertiesReleaseConfig = new Properties()
+try {
+    // Other configuration here
+    File propertiesFile = new File(System.getProperty('user.home') + '/.jreleaser/config.properties')
+    if (propertiesFile.exists()) {
+        propertiesFile.withInputStream {
+            propertiesReleaseConfig.load(it)
+        }
+    } else {
+        println "[JReleaser Notice] JReleaser config properties file not found at: ${propertiesFile.absolutePath}"
+    }
+} catch (Exception ex) {
+    println "[JReleaser Notice] Error loading JReleaser config properties: ${ex.message}"
+}
+def load = properties
+
+
+signing {
+    try {
+        def signingKey = load.get("signing.keyId")
+        def signingPassword = load.get("signing.password")
+        useGpgCmd()
+    } catch (Exception e) {
+        // Ignorer les erreurs de signature si les clés ne sont pas disponibles
+        logger.warn("Signature configuration is not complete, skipping signing: ${e.message}")
+    }
+}
+
+tasks.configureEach { task ->
+    if (task.class.name.contains('JReleaser')) {
+        if (task.hasProperty('outputDirectory')) {
+            task.outputDirectory = layout.buildDirectory.dir("jreleaser-out")
+        }
+    }
+}
+
 publishing {
     publications {
         maven(MavenPublication) {
@@ -168,8 +234,8 @@ publishing {
                 url = 'https://github.com/manuelddahmen/plantgrowth'
                 licenses {
                     license {
-                        name = 'GNU General Public License v3.0'
-                        url = 'https://www.gnu.org/licenses/gpl-3.0.html'
+                        name = 'GNU General Public License v2.0'
+                        url = 'https://www.gnu.org/licenses/old-licenses/gpl-2.0.html'
                         distribution = 'repo'
                     }
                 }
@@ -188,5 +254,138 @@ publishing {
                 }
             }
         }
+    }
+
+    repositories {
+        maven {
+            url = layout.buildDirectory.dir('staging-deploy')
+        }
+
+    }
+}
+
+
+
+jreleaser {
+    signing {
+
+        active = 'ALWAYS'
+        armored = true
+        mode = 'FILE'
+        //publicKey = load.get('signing.publicKeyPath')
+        passphrase = load.get('signing.passphrase')
+        def secretKeyPath = load.get('signing.secretKey')
+        if (secretKeyPath) {
+            File skFile = new File(secretKeyPath as String)
+            secretKey = skFile.isAbsolute() ? secretKeyPath : new File(System.getProperty('user.home'), secretKeyPath).absolutePath
+        }
+    }
+    release {
+        github {
+            token = load.get('release.github.token') ?: ''
+        }
+    }
+    project {
+        name = 'plantgrowth'
+        java.artifactId = 'plantgrowth'
+        java.groupId = 'one.empty3'
+        java.version = versionName
+        version = versionName
+        license = 'GPL-2.0-or-later'
+        authors = ['Manuel D DAHMEN']
+        description = 'Fratale de Koch et autres tests LSystem'
+        copyright = "Author : Manuel D. Dahmen, License: GPL-2.0"
+        icon {
+            // Publicly available URL. PNG format is preferred.
+            //
+            url = 'https://empty3.one/favicon.ico'
+            // Marks this icon as the primary one.
+            // Only a single icon may be set as primary.
+            //
+            primary = true
+            // Image width in pixels.
+            //
+            width = 47
+            // Image height in pixels.
+            //
+            height = 47
+        }
+    }
+
+    deploy {
+        maven {
+            // Enable or disable all configured deployers.
+            // Supported values are [`NEVER`, `ALWAYS`, `RELEASE`, `SNAPSHOT`].
+            // Defaults to `ALWAYS`.
+            //
+            active = 'ALWAYS'
+            pomchecker {
+                // Defines the tool version to use.
+                //
+                version = '1.11.0'
+
+                // Fail the release if pomchecker outputs a warning.
+                // Defaults to `true`.
+                //
+                failOnWarning = false
+
+                // Fail the release if pomchecker outputs an error.
+                // Defaults to `true`.
+                //
+                failOnError = false
+            }
+            mavenCentral {
+                app {
+                    active = 'ALWAYS'
+                    url = 'https://central.sonatype.com/api/v1/publisher'
+                    gitRootSearch = false
+                    username = propertiesReleaseConfig.get('JRELEASER_MAVENCENTRAL_USERNAME')
+                    password = propertiesReleaseConfig.get('JRELEASER_MAVENCENTRAL_PASSWORD')
+                    authorization = 'BASIC'
+                    sign = true
+                    // Password for login into the MAVENCENTRAL service.
+                    //
+                    // List of directories where staged artifacts can be found.
+                    stagingRepository('build/staging-deploy')
+
+                    // Defines the connection timeout in seconds.
+                    // Defaults to `20`.
+                    //
+                    connectTimeout = 20
+
+                    // Defines the read timeout in seconds.
+                    // Defaults to `60`.
+                    //
+                    readTimeout = 60
+
+
+                    // Registered publication namespace.
+                    // Defaults to `${project.java.groupId}`.
+                    //
+                    namespace = 'one.empty3'
+
+                    // Deployment identifier used for publication.
+                    //
+                    deploymentId = 'd54226c8-5abd-4679-bc76-451c3ae38bfb'
+
+                    // Time to wait between state transition checks, in seconds.
+                    // Defaults to `10`.
+                    //
+                    retryDelay = 10
+
+                    // Maximum number of attempts to verify state transition.
+                    // Defaults to `60`.
+                    //
+                    maxRetries = 120
+                }
+            }
+        }
+    }
+    upload {
+        // Enable or disable all configured uploaders.
+        // Supported values are [`NEVER`, `ALWAYS`, `RELEASE`, `SNAPSHOT`].
+        // Defaults to `ALWAYS`.
+        //
+        active = 'ALWAYS'
     }
 }

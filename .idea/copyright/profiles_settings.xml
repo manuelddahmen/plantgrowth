@@ -1,7 +1,7 @@
 <component name="CopyrightManager">
-  <settings default="Copyright Libre GPL3">
+  <settings default="Copyright Libre GPL2">
     <module2copyright>
-      <element module="All" copyright="Copyright Libre GPL3" />
+      <element module="All" copyright="Copyright Libre GPL2" />
     </module2copyright>
   </settings>
 </component>

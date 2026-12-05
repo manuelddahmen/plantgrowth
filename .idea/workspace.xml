@@ -8,99 +8,56 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7fd09acf-54f1-4728-a241-41207a28a4a0" name="Default" comment="commit">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/META-INF/MANIFEST.MF" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github/workflows/maven.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitlab-ci.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__be_manudahmen_empty3_64.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__be_manudahmen_jcalculator_1_5.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__ch_qos_logback_logback_classic_1_0_0.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__ch_qos_logback_logback_core_1_0_0.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__ch_randelshofer_montemedia_0_7_7.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_sun_tools_1_5_0.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__commons_cli_commons_cli_1_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_media_jai_codec_1_1_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_media_jai_com_springsource_javax_media_jai_codec_1_1_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_media_jai_com_springsource_javax_media_jai_core_1_1_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_media_jai_core_1_1_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_media_jai_imageio_1_1.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_media_jmf_2_1_1e.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__javax_vecmath_vecmath_1_5_2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__junit_junit_4_12.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_hamcrest_hamcrest_core_1_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_slf4j_slf4j_api_1_6_4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__xuggle_xuggle_xuggler_5_4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/lib.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/release.bat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/copyright/Copyright_Libre_GPL3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/copyright/profiles_settings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/copyright/profiles_settings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.travis.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/_windows/git.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/_windows/laf.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/_windows/path.macros.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/codestyles/Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/lib-maven" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/TreeData.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/generativemusic.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/Action.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/AppSound.fxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/ApplyActions.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/Constant.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/FunctionalParameter$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/FunctionalParameter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/LSystem$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/LSystem$2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/LSystem$3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/LSystem$4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/LSystem.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/NotWellFormattedSystem.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/Parameter.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/ParameterSequence.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/Parameters$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/Parameters.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/Symbol.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/SymbolSequence.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/TestCaseExtended.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/actionstype/CharacterAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/actionstype/DoubleAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/actionstype/IntegerAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/actionstype/StringAction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Axis.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/DrawingLSystem2D.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Rotation.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Rotation2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Turtle2D.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Turtle3D.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Turtle3D_1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Turtle3D_2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Turtle3D_3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/one/empty3/growth/graphics/Turtle3D_4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/exported-pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/plant-growth-1.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.TestBasic.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.TestMethodEqualsSymbol.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.TestRotation.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.TestRotation2_methodeBis.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.graphics.Turtle2DTest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.graphics.Turtle3D_4Test.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.graphics.test.TestDrawingLSystem2D.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.graphics.test.Turtle3DTest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-be.manudahmen.growth.graphics.test.Turtle3D_2Test.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.TestBasic.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.TestMethodEqualsSymbol.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.TestRotation.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.TestRotation2_methodeBis.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.graphics.Turtle2DTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.graphics.Turtle3D_4Test.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.graphics.test.TestDrawingLSystem2D.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.graphics.test.Turtle3DTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/surefire-reports/be.manudahmen.growth.graphics.test.Turtle3D_2Test.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/be/manudahmen/growth/graphics/test/TestDrawingLSystem2D.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/be/manudahmen/growth/graphics/test/Turtle3DTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/be/manudahmen/growth/graphics/test/Turtle3D_2Test.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/LICENCE" beforeDir="false" afterPath="$PROJECT_DIR$/LICENCE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gradle.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resouces/fxml/AppSound.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/resouces/fxml/AppSound.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/generativemusic.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/generativemusic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Action.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Action.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/AppSound.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/AppSound.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/AppSound.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/AppSound.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/ApplyActions.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/ApplyActions.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Constant.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Constant.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/FunctionalParameter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/FunctionalParameter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/LSystem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/LSystem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/NotWellFormattedSystem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/NotWellFormattedSystem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Parameter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Parameter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/ParameterSequence.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/ParameterSequence.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Parameters.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Parameters.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Symbol.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/Symbol.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/SymbolSequence.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/SymbolSequence.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/TestCaseExtended.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/TestCaseExtended.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/TreeData.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/TreeData.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/CharacterAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/CharacterAction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/DoubleAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/DoubleAction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/IntegerAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/IntegerAction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/StringAction.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/actionstype/StringAction.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Axis.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Axis.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/DrawingLSystem2D.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/DrawingLSystem2D.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Rotation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Rotation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Rotation2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Rotation2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle2D.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle2D.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_1.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/one/empty3/growth/graphics/Turtle3D_4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/fxml/AppSound.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/fxml/AppSound.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/TestDrawingLSystem2D.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/TestDrawingLSystem2D.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle2DTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle2DTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle3DTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle3DTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle3D_2Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle3D_2Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle3D_4Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/graphics/test/Turtle3D_4Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestBasic.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestBasic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestMethodEqualsSymbol.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestMethodEqualsSymbol.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestRotation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestRotation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestRotation2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestRotation2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestRotation2_methodeBis.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestRotation2_methodeBis.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -113,7 +70,7 @@
     </execution>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="104" />
+    <option name="cachedIndexableFilesCount" value="103" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="ExternalProjectsData">
@@ -186,18 +143,18 @@
       </map>
     </option>
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "manuelddahmen"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;manuelddahmen&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/manuelddahmen/plantgrowth.git",
-    "accountId": "22b0f406-63c4-4da6-b210-9f07f25c15f8"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/manuelddahmen/plantgrowth.git&quot;,
+    &quot;accountId&quot;: &quot;22b0f406-63c4-4da6-b210-9f07f25c15f8&quot;
   }
-}]]></component>
+}</component>
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
       <list>
@@ -291,61 +248,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0064790589516752" />
-      <entry key="MS500" value="1.365008017227416" />
-      <entry key="S2" value="1.791618734713881" />
-      <entry key="S5" value="2.1879229775474327" />
-      <entry key="S10" value="2.9999024802023166" />
-      <entry key="S30" value="7.853120420715007" />
-      <entry key="S60" value="15.86164860221945" />
-      <entry key="M2" value="25.280104558855125" />
-      <entry key="M5" value="34.6603142974178" />
-      <entry key="M10" value="39.37186848219347" />
-      <entry key="M15" value="41.59707456655389" />
-      <entry key="M30" value="44.592717571639916" />
-      <entry key="H1" value="46.592892093781586" />
-      <entry key="H2" value="48.85432617082864" />
-      <entry key="H4" value="57.29706895927265" />
-      <entry key="D1" value="132.42649668770017" />
-      <entry key="W1" value="178.86765883207906" />
+      <entry key="MS100" value="1.0065529316842259" />
+      <entry key="MS500" value="2.1581416865920025" />
+      <entry key="S2" value="8.034706309693785" />
+      <entry key="S5" value="16.34445459300951" />
+      <entry key="S10" value="25.0392282055555" />
+      <entry key="S30" value="37.30224516865357" />
+      <entry key="S60" value="42.07310712067265" />
+      <entry key="M2" value="44.86731871933633" />
+      <entry key="M5" value="46.7024060756738" />
+      <entry key="M10" value="47.3437955480051" />
+      <entry key="M15" value="47.568044012777435" />
+      <entry key="M30" value="47.929604910109774" />
+      <entry key="H1" value="48.56110654454545" />
+      <entry key="H2" value="49.51348167265016" />
+      <entry key="H4" value="53.67793295936832" />
+      <entry key="D1" value="143.19523287400318" />
+      <entry key="W1" value="237.62262082354133" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="7.748632968907302E-272" />
-      <entry key="S5" value="3.594926670315084E-109" />
-      <entry key="S10" value="5.995770734705496E-55" />
-      <entry key="S30" value="8.4323444647114E-19" />
-      <entry key="S60" value="9.182779788664976E-10" />
-      <entry key="M2" value="3.0303101802728036E-5" />
-      <entry key="M5" value="0.015580982290059142" />
-      <entry key="M10" value="0.12482380498149834" />
-      <entry key="M15" value="0.2497650180838364" />
-      <entry key="M30" value="0.4997655340595723" />
-      <entry key="H1" value="0.7076963552844597" />
-      <entry key="H2" value="0.8682892120153762" />
-      <entry key="H4" value="1.0827561662072798" />
-      <entry key="D1" value="1.7268500795849404" />
-      <entry key="W1" value="1.9560559135792057" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="5.0621681069622843E-166" />
+      <entry key="M5" value="7.616134855979689E-67" />
+      <entry key="M10" value="8.727046955287731E-34" />
+      <entry key="M15" value="9.132258756608231E-23" />
+      <entry key="M30" value="9.556296161423144E-12" />
+      <entry key="H1" value="3.09462912257835E-6" />
+      <entry key="H2" value="0.0018157047505199862" />
+      <entry key="H4" value="0.04951320942215922" />
+      <entry key="D1" value="1.032649732786164" />
+      <entry key="W1" value="1.8175276922893762" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7898467290563823" />
-      <entry key="MS500" value="1.3027770927669409" />
-      <entry key="S2" value="1.7714933649384703" />
-      <entry key="S5" value="2.179007945071191" />
-      <entry key="S10" value="2.9946994821932282" />
-      <entry key="S30" value="7.849205644678079" />
-      <entry key="S60" value="15.857693993253134" />
-      <entry key="M2" value="25.27698085443885" />
-      <entry key="M5" value="34.67344012316582" />
-      <entry key="M10" value="39.4930729863896" />
-      <entry key="M15" value="41.84274223611379" />
-      <entry key="M30" value="45.08881197590224" />
-      <entry key="H1" value="47.29809546583485" />
-      <entry key="H2" value="49.721133542395926" />
-      <entry key="H4" value="58.3789546541442" />
-      <entry key="D1" value="134.153133846638" />
-      <entry key="W1" value="180.823680298111" />
+      <entry key="MS100" value="0.9327405294861083" />
+      <entry key="MS500" value="2.1262549986606922" />
+      <entry key="S2" value="8.000087808377556" />
+      <entry key="S5" value="16.312513330327715" />
+      <entry key="S10" value="25.011960886859203" />
+      <entry key="S30" value="37.283874232584814" />
+      <entry key="S60" value="42.060628489430705" />
+      <entry key="M2" value="44.85982135863838" />
+      <entry key="M5" value="46.699022640104715" />
+      <entry key="M10" value="47.34203041585928" />
+      <entry key="M15" value="47.56683901273546" />
+      <entry key="M30" value="47.92887964391826" />
+      <entry key="H1" value="48.56053640829799" />
+      <entry key="H2" value="49.51485694542373" />
+      <entry key="H4" value="53.727116316599556" />
+      <entry key="D1" value="144.2276800791829" />
+      <entry key="W1" value="239.44010418046983" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:/PHP/php.exe" />
@@ -482,39 +439,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Downloaded.Files.Path.Enabled": "false",
-    "Gradle.Build plantgrowth.executor": "Run",
-    "KEY_CHAT_IN_TOOLWINDOW": "false",
-    "Repository.Attach.Annotations": "false",
-    "Repository.Attach.JavaDocs": "false",
-    "Repository.Attach.Sources": "false",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "gradle.sync.parallel.migration.suppressed": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/current/apps/plantgrowth",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.23947972",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Gradle.Build plantgrowth.executor&quot;: &quot;Run&quot;,
+    &quot;KEY_CHAT_IN_TOOLWINDOW&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;gradle.sync.parallel.migration.suppressed&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/current/apps/plantgrowth&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.23947972&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="be.manudahmen.growth.audio" />
       <recent name="be.manudahmen.growth" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\current\apps\plantgrowth" />
       <recent name="C:\Users\manue\IdeaProjects\plantgrowth" />
       <recent name="C:\Users\Line\IdeaProjects\Plants-2.0\resouces\fxml" />
       <recent name="C:\Users\Line\IdeaProjects\Plants-2.0\src\java\test\be\manudahmen\growth\test" />
@@ -1219,8 +1177,7 @@
     <MESSAGE value="Advance. Debugging phase" />
     <MESSAGE value="commit" />
     <option name="LAST_COMMIT_MESSAGE" value="commit" />
-    <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
-    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="NON_MODAL_COMMIT_POSTPONE_SLOW_CHECKS" value="false" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -1237,7 +1194,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/test/java/one/empty3/growth/test/TestMethodEqualsSymbol.java</url>
-          <line>10</line>
+          <line>5</line>
           <option name="timeStamp" value="35" />
         </line-breakpoint>
       </breakpoints>
@@ -1945,7 +1902,7 @@
       </state>
       <state key="Copyright.UI">
         <settings>
-          <last-edited>Copyright Libre GPL3</last-edited>
+          <last-edited>Copyright Libre GPL2</last-edited>
           <splitter-proportions>
             <option name="proportions">
               <list>
